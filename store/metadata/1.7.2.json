@@ -1,0 +1,71 @@
+{
+ "ar-SA": {
+  "keywords": "قتل,لعبة,العاب,غموض,جريمة,لغز,قضية,بدون,نت,انترنت,تفكير,منطقي,تحري,ذكاء"
+ },
+ "ru": {
+  "keywords": "убийство,игра,детективные,расследование,сыщик,дедукция,улики,тайна,головоломки,интернета,загадки"
+ },
+ "tr": {
+  "keywords": "cinayet,vaka,polisiye,suç,suçlu,bulma,dedektiflik,internetsiz,gizemli,çözme,mantık,bulmaca,kim,ipucu"
+ },
+ "hi": {
+  "keywords": "murder,logical,reasoning,games,find,culprit,investigation,crime,riddle,jasoos,jasoosi,paheli,hindi"
+ },
+ "bn-BD": {
+  "keywords": "murder,খুন,detective,goyenda,dhadha,bangla,bengali,অপরাধী,তদন্ত,সূত্র,যুক্তি,কেস,ডিটেকটিভ,মগজ,খেলা"
+ },
+ "mr-IN": {
+  "keywords": "खून,logical,reasoning,detective,marathi,गुन्हेगार,संशयित,सुगावा,गूढ,तर्क,डिटेक्टिव,प्रकरण,मेंदू,खेळ"
+ },
+ "te-IN": {
+  "keywords": "murder,హత్య,mind,iq,riddle,detective,thriller,telugu,దోషి,నేరం,రహస్యం,లాజిక్,పజిల్,కేసు,తెలివి"
+ },
+ "ur-PK": {
+  "keywords": "murder,sudoku,mystery,detective,offline,logic,puzzle,crime,whodunnit,riddle,investigation,suspect"
+ },
+ "ja": {
+  "keywords": "殺人,殺人数独,ゲーム,数独,ロジック,論理的思考,事件簿,解決,手がかり,捜査,刑事,証言,脳トレ,ミステリー,サスペンス,頭の体操,オフライン,誰,当て,毎日,難しい,犯罪,暇つぶし,名探偵"
+ },
+ "ko": {
+  "keywords": "살인,살인사건,추리게임,논리퍼즐,추리퍼즐,추리퀴즈,두뇌퍼즐,수수께끼,범죄,사건,미스터리,명탐정,용의자,단서,증거,수사,형사,오프라인,매일,알리바이,크라임,논리,퍼즐"
+ },
+ "zh-Hans": {
+  "keywords": "谋杀,探案,刑侦,犯罪,悬疑,烧脑,线索,谜题,神探,益智游戏,离线,逻辑推理,逻辑思维,九宫格,脑力,嫌疑人,证词,智力,休闲,悬案,每日,不在场证明,侦探游戏,推理游戏,谜案"
+ },
+ "vi": {
+  "keywords": "mạng,trinh,logic,trò,chơi,câu,đố,giải,suy,luận,bí,ẩn,điều,tra,offline,vụ,phạm,tội,tìm,manh,mối"
+ },
+ "id": {
+  "keywords": "pembunuhan,teka,teki,logika,offline,tanpa,iklan,kasus,kriminal,penyelidikan,pelaku,permainan"
+ },
+ "en-US": {
+  "keywords": "murder,whodunnit,culprit,find,deduction,crime,investigation,solving,solve,case,cozy,daily,grid"
+ },
+ "en-GB": {
+  "keywords": "murder,whodunnit,culprit,find,deduction,crime,investigation,solve,case,cozy,daily,grid,offline,cosy"
+ },
+ "es-ES": {
+  "keywords": "asesinato,culpable,sospechoso,crimen,misterio,sin,anuncios,resolver,caso,investigación,pista,lógico"
+ },
+ "es-MX": {
+  "keywords": "asesinato,culpable,sospechoso,crimen,misterio,sin,anuncios,resolver,caso,investigación,pista,lógico"
+ },
+ "pt-BR": {
+  "keywords": "assassinato,crime,criminal,caso,resolver,mistério,culpado,suspeito,investigação,dicas,pista,lógica"
+ },
+ "pt-PT": {
+  "keywords": "assassinato,crime,criminal,caso,resolver,mistério,charadas,culpado,suspeito,investigação,lógica"
+ },
+ "fr-FR": {
+  "keywords": "meurtre,mystère,policière,criminelle,coupable,qui,est,le,crime,énigme,suspect,hors,ligne,logique"
+ },
+ "de-DE": {
+  "keywords": "mord,mordfall,krimi,detektiv,täter,fälle,lösen,ermittler,verdächtige,kriminalfälle,logik,spiele"
+ },
+ "it": {
+  "keywords": "omicidio,giallo,investigatore,colpevole,crimine,detective,indizi,indagine,enigmi,irrisolti,gioco"
+ },
+ "nl-NL": {
+  "keywords": "moord,dader,mysterie,misdaad,zaak,spel,spelletjes,puzzel,raadsel,vind,verdachte,denksport"
+ }
+}
