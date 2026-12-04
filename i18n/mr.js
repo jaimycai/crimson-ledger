@@ -392,6 +392,8 @@
     "Week {0} · {1} {2} · {3}. Elke week één speciale zaak op meesterniveau; iedereen speelt dezelfde. Deel je resultaat met andere speurders.": "आठवडा {0} · {1} {2} · {3}. दर आठवड्याला निष्णात पातळीवरचे एक खास प्रकरण; सगळे तेच खेळतात. तुमचा निकाल इतर शोधकांसोबत शेअर करा.",
     "💬 Wat kan beter?": "💬 काय सुधारता येईल?",
     "Schrijf ons": "आम्हाला लिहा",
+    "Beoordeel Crimson Ledger": "Crimson Ledger ला रेटिंग द्या",
+    "App Store ↗": "App Store ↗",
     "Wat kan beter?": "काय सुधारता येईल?",
     "Vertel wat je mist of wat niet goed werkt. Je bericht gaat anoniem naar de maker van het spel. Zet er geen naam of e-mailadres in.": "तुम्हाला काय कमी वाटते किंवा काय नीट चालत नाही, ते सांगा. तुमचा संदेश नाव न सांगता खेळाच्या निर्मात्यापर्यंत पोहोचतो. त्यात तुमचे नाव किंवा ईमेल पत्ता लिहू नका.",
     "Bijvoorbeeld: welke zaak je lastig vond, of wat je nog mist in het spel.": "उदा.: कोणते प्रकरण अवघड वाटले, किंवा खेळात आणखी काय हवे.",

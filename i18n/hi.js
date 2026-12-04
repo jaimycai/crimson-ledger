@@ -392,6 +392,8 @@
     "Week {0} · {1} {2} · {3}. Elke week één speciale zaak op meesterniveau; iedereen speelt dezelfde. Deel je resultaat met andere speurders.": "हफ़्ता {0} · {1} {2} · {3}। हर हफ़्ते मास्टर लेवल का एक ख़ास केस; सब एक ही केस खेलते हैं। अपना नतीजा दूसरे जासूसों के साथ शेयर करें।",
     "💬 Wat kan beter?": "💬 क्या बेहतर हो सकता है?",
     "Schrijf ons": "हमें लिखें",
+    "Beoordeel Crimson Ledger": "Crimson Ledger को रेटिंग दें",
+    "App Store ↗": "App Store ↗",
     "Wat kan beter?": "क्या बेहतर हो सकता है?",
     "Vertel wat je mist of wat niet goed werkt. Je bericht gaat anoniem naar de maker van het spel. Zet er geen naam of e-mailadres in.": "बताइए कि आपको क्या कमी लगती है या क्या ठीक से काम नहीं करता। आपका संदेश बिना नाम के गेम बनाने वाले तक पहुँचता है। इसमें अपना नाम या ईमेल पता न लिखें।",
     "Bijvoorbeeld: welke zaak je lastig vond, of wat je nog mist in het spel.": "जैसे: कौन-सा केस मुश्किल लगा, या गेम में और क्या होना चाहिए।",

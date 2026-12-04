@@ -49,7 +49,7 @@ const days = Number(process.argv[feedback ? 3 : 2]) || 30;
   if (ch) console.log(`Vriend uitgedaagd:              ${ch} keer getikt, ${chDone} keer gedeeld · webdagzaak geopend via een uitdaging: ${sum(r => r.e === 'open' && r.p === 'webdaily' && r.a === 'challenge')}`);
   const quits = rows.filter(r => r.e === 'quit').reduce((m, r) => (m[`${r.a}${r.n ? ' ' + r.n : ''}`] = (m[`${r.a}${r.n ? ' ' + r.n : ''}`] || 0) + r.c, m), {});
   if (Object.keys(quits).length) console.log(`Verlaten zonder oplossing:      ${Object.entries(quits).sort((x, y) => y[1] - x[1]).slice(0, 8).map(([k, v]) => `${k}: ${v}`).join(', ')}`);
-  console.log(`Hints verdiend (★★★): ${sum(r => r.e === 'hint_earned')}  Gratis hint bij vastlopen: ${sum(r => r.e === 'stuck_hint')}  Webdagzaak → App Store: ${sum(r => r.e === 'cta')}`);
+  console.log(`Hints verdiend (★★★): ${sum(r => r.e === 'hint_earned')}  Gratis hint bij vastlopen: ${sum(r => r.e === 'stuck_hint')}  Webdagzaak → App Store: ${sum(r => r.e === 'cta' && r.a === 'appstore')}  Beoordeelknop: ${sum(r => r.e === 'cta' && r.a === 'rate')}`);
   const by = k => Object.entries(rows.filter(r => r.e === 'open').reduce((m, r) => (m[r[k]] = (m[r[k]] || 0) + r.c, m), {})).map(([a, b]) => `${a} ${b}`).join(', ');
   console.log(`Opens per platform: ${by('p') || '-'}   per taal: ${by('l') || '-'}`);
 })();

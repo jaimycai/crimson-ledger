@@ -1209,6 +1209,13 @@ const App = {
       chkL.checked = this.liveActivityOn();
       chkL.addEventListener('change', () => { this.storageSet('crimson-live-activity', chkL.checked ? '1' : '0'); this.liveCase(chkL.checked ? 'clock' : 'leave'); });
     }
+    // 1.7.3: een vaste weg naar het reviewscherm in de App Store (iOS-app), ook als Apples venster niet meer komt
+    // (hooguit drie keer per jaar, zie maybeAskReview). Teller cta 'rate'.
+    const rate = document.getElementById('settings-rate'), C = window.Capacitor;
+    if (rate && C && C.isNativePlatform && C.isNativePlatform() && C.getPlatform && C.getPlatform() === 'ios') {
+      rate.hidden = false;
+      rate.querySelector('a').addEventListener('click', () => { if (typeof Meting !== 'undefined') Meting.send('cta', 'rate'); });
+    }
     const chkM = document.getElementById('chk-meting');
     if (chkM && typeof Meting !== 'undefined') { chkM.checked = Meting.on(); chkM.addEventListener('change', () => Meting.setOn(chkM.checked)); }
     const row = document.getElementById('settings-reminder'), chk = document.getElementById('chk-reminder');
