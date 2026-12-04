@@ -1,25 +1,27 @@
-# Persmap Crimson Ledger (stand 1.6, november 2026)
+# Persmap Crimson Ledger (stand 1.7, december 2026)
 
 Bijgewerkt op 3 november 2026 voor versie 1.6 (punt #18 van `docs/onderzoek/MARKETINGSKILLS-2026-11.md`, skill
 `public-relations`; context `.agents/product-marketing.md` v2). Vervangt het concept van 10 oktober (oude naam, "96 zaken").
+Op 4 december 2026 bijgewerkt voor 1.7: haak, beide pitches, winkelnamen, "Nieuw in 1.7" en spelers.
 
 Regels voor alles hieronder: leid met puzzelplezier; geen enkel woord uit de lijst "Nooit" van `.agents/product-marketing.md`,
 in geen enkele taal; geen merknamen van anderen; gratis en de Pass hooguit één keer, neutraal, aan het eind. Niets versturen zonder akkoord van Jaimy, en pas
-versturen als 1.6 live staat (de pitch zegt "vandaag").
+versturen zolang 1.7 de nieuwste versie is (de pitch zegt "de nieuwe versie").
 
 ## 1. De haak
 
-**Nieuws:** de grootste update tot nu toe. Acht nieuwe werelden, nog steeds zonder reclame tussen de zaken, en elke zaak
-is met logica op te lossen, zonder te gokken.
+**Nieuws:** versie 1.7, live sinds 17 november 2026. Je stuurt de zaak van vandaag naar een vriend, met je tijd erbij. Een
+widget zet de zaak en je streak op het beginscherm, en Game Center heeft twee ranglijsten en 36 prestaties. De acht werelden
+van 1.6 (§4) blijven bruikbaar als tweede onderwerp.
 
 **Waarom nu, waarom wij:** het genre (sudoku met verdachten) is dit jaar groot geworden door een puzzelboek; de grootste
 app in het genre toont na elke puzzel reclame. Crimson Ledger is gemaakt door één Nederlandse maker, speelt in 20 talen
 en heeft geen reclame tussen de zaken. (Let op: reclame komt er misschien vanaf 5.000-10.000 downloads, zie
 `docs/STRATEGIE.md` §7. Pas de haak dan aan.)
 
-## 2. Pitch (Nederlands, 140 woorden, Jaimy verstuurt zelf)
+## 2. Pitch (Nederlands, Jaimy verstuurt zelf)
 
-Onderwerp: Nederlandse puzzelapp Crimson Ledger krijgt acht nieuwe werelden, nog steeds zonder reclame
+Onderwerp: Nederlandse puzzelapp Crimson Ledger: daag een vriend uit voor de zaak van vandaag
 
 > Hoi [naam],
 >
@@ -27,9 +29,9 @@ Onderwerp: Nederlandse puzzelapp Crimson Ledger krijgt acht nieuwe werelden, nog
 > Elke zaak is een plattegrond met een paar verdachten en hun verklaringen ("ik stond naast een plant"). Zet iedereen op
 > zijn plek; wie alleen was met het slachtoffer, is de dader. Er is altijd precies één oplossing, dus je hoeft nooit te gokken.
 >
-> Vandaag verschijnt de grootste update tot nu toe: acht nieuwe werelden, van een oceaanstomer onder de komeet van Halley
-> tot een poolstation in de poolnacht en een hanok in Korea. Hints leggen uit in plaats van te verklappen, en tussen de
-> zaken zit geen reclame. Ik maak het spel alleen, vanuit Nederland.
+> In de nieuwe versie stuur je de zaak van vandaag naar een vriend, met je eigen tijd erbij. Op het beginscherm staan de
+> zaak en je streak in een widget, en in Game Center staat elke dag een nieuwe ranglijst voor de snelste tijd. Ik maak het
+> spel alleen, vanuit Nederland, en tussen de zaken zit geen reclame.
 >
 > Gratis te downloaden; de Crimson Pass (eenmalig € 4,99) opent alles. Ik stuur je graag een code.
 >
@@ -39,21 +41,21 @@ Onderwerp: Nederlandse puzzelapp Crimson Ledger krijgt acht nieuwe werelden, nog
 > Groet,
 > Jaimy Cai
 
-## 3. Pitch (English, 147 words)
+## 3. Pitch (English)
 
-Subject: Crimson Ledger, a sudoku with suspects, adds eight new worlds and still shows no ads between cases
+Subject: Crimson Ledger, a sudoku with suspects, now lets you challenge a friend to today's case
 
 > Hi [name],
 >
 > Crimson Ledger is a sudoku with suspects: endless puzzle fun, a new case every day and pure logic. Each case is a floor
 > plan with a few suspects and their statements ("I stood next to a plant"). Put everyone in place; whoever was alone with
-> the victim is the culprit. Every case has exactly one solution, so you never have to guess.
+> the victim is the culprit. There is always exactly one solution, so you never have to guess.
 >
-> Today the biggest update so far comes out: eight new worlds, from an ocean liner under Halley's comet to a polar station
-> in the polar night and a hanok in Korea. Hints explain instead of spoiling, and there are no ads between cases. I make
-> the game on my own, in the Netherlands.
+> The new version lets you send today's case to a friend, with your time. A widget puts the case and your streak
+> on your Home Screen, and Game Center has a new leaderboard every day for the fastest time. I make the game on my own, in
+> the Netherlands, and there are no ads between cases.
 >
-> Free to download; the Crimson Pass (a one-time purchase) opens everything. I'd be glad to send you a code.
+> Free to download; the Crimson Pass (a one-time purchase) opens everything. Happy to send you a code.
 >
 > App Store: https://apps.apple.com/app/id6812534368?ct=press
 > Press kit: [press kit link]
@@ -66,15 +68,16 @@ Subject: Crimson Ledger, a sudoku with suspects, adds eight new worlds and still
 | | |
 |---|---|
 | Naam | Crimson Ledger |
-| Naam in de winkel vanaf 1.6 | nl "Crimson Ledger: Detective Game", en-US "Crimson Ledger: Mystery Sudoku", de "Crimson Ledger: Detektivspiel", fr "Crimson Ledger: Sudoku Enquête", it "Crimson Ledger: Sudoku Mistero", es-ES "Crimson Ledger: Detectives", pt-BR "Crimson Ledger: Detetive" (alle 23 talen: `store/metadata/1.6.0/*.json`) |
+| Naam in de winkel (sinds 1.6.1, live 4-12) | nl en us "Mystery Sudoku: Crimson Ledger", de "Rätsel-Sudoku: Crimson Ledger", fr "Sudoku Enquête: Crimson Ledger", it "Sudoku Mistero: Crimson Ledger", es "Sudoku: Crimson Ledger", br "Sudoku Enigma: Crimson Ledger" (alle 23 talen: `store/metadata/1.6.1/*.json`) |
 | Maker | Jaimy Cai, onafhankelijke maker uit Nederland |
 | Platform | iPhone en iPad (iOS); Android in gesloten test |
 | Talen | 20 in het spel, 23 in de App Store |
 | Prijs | Gratis te downloaden. Crimson Pass € 4,99 eenmalig (alles open), losse werelden € 1,99. Geen abonnement, geen account |
 | Reclame | Geen reclame tussen de zaken |
 | Inhoud | 24 werelden, elke dag een nieuwe zaak, een zaak van de week op meesterniveau, eindeloos archief; elke zaak heeft één oplossing |
+| Nieuw in 1.7 (17-11-2026) | Een vriend uitdagen voor de zaak van vandaag, met je tijd erbij; widgets met de zaak en je streak op beginscherm en toegangsscherm; Game Center met een ranglijst voor totale punten, een dagelijkse ranglijst voor de snelste tijd en 36 prestaties; een makkelijkere dagzaak in de eerste week |
 | Nieuw in 1.6 | Acht werelden; kruisje, wegstrepen, inzoomen en uitleg op het bord; "Zo zat het" na elke zaak; gemiste dagzaken naspelen; herinneringen van Inspecteur Van Dam; je open zaak op het toegangsscherm en in het Dynamic Island; nieuwe animaties; iPad |
-| Spelers | ~8 nieuwe spelers per dag (oktober 2026), vooral via zoeken in de App Store |
+| Spelers | 51 tot 60 nieuwe iOS-spelers per week (november 2026, eigen teller), vooral via zoeken in de App Store |
 
 **De acht nieuwe werelden (1.6)**
 
@@ -122,8 +125,8 @@ schreven); geen massamail. Na een week zonder antwoord hooguit één korte herin
 
 ## 7. Toets (skill `public-relations`)
 
-- Onder 150 woorden: nl 140, en 147 (aanhef, groet en links meegeteld).
-- Nieuwshaak in de eerste alinea's: acht nieuwe werelden, vandaag.
+- Onder 150 woorden: nl 146, en 148 (aanhef, groet en links meegeteld).
+- Nieuwshaak in de tweede alinea: een vriend uitdagen, widget en Game Center (1.7).
 - Zelf te controleren feiten: elke bewering staat in de App Store of in het spel.
 - Geen woord uit de lijst "Nooit" (gecontroleerd met de woordregel van `store/metadata/check-1.6.js`), geen merknamen van
   anderen, geen "verslavend".

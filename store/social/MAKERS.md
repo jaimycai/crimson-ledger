@@ -6,6 +6,10 @@ genreterm (BR 4, IT 5, ES/MX/FR 7) een gratis Crimson Pass geven. Wie wil, post 
 **Stand: 15 gecontroleerd. BR 4, IT 4, ES 4, MX 2, FR 1.** Mexico leverde maar twee makers op die aan alle eisen voldoen. De vrije
 plek ging naar Spanje, omdat Spanje in de volgorde vóór Frankrijk komt. Reserves staan onder de tabel.
 
+**Stand 4 december 2026:** er is niets verstuurd. In App Store Connect bestaan nog geen aanbiedingscodes voor de Crimson Pass
+(nagekeken via de API), dus §3 stap 1 tot 5 moet eerst. De lijst is van 28 oktober: kijk vóór het versturen per maker of de
+laatste relevante post nog van de afgelopen 30 dagen is. De berichten in §2 noemen geen versie en kloppen nog met 1.7.2.
+
 ## 1. De vijftien
 
 Alles is op 28-10-2026 nagekeken op de openbare profiel- en postpagina's, zonder in te loggen. Volgers zijn de telling van die dag;

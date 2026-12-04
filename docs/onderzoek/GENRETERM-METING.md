@@ -28,3 +28,19 @@ Uitgangspunt: op 28-10 stonden we in deze tien landen op 3 tot 13, op 30-11 (1.7
 Beoordelingen: NL 9 (4.44), FR 2 (5.00); 0 in de andere tien gemeten winkels.
 
 Nieuwe iOS-spelers 1-3 december: 8, 7, 13 per dag; nog geen stijging uit de talen van de genreterm (eigen teller).
+
+### ASC-cijfers tot en met 2-12 (gemeten 4-12)
+
+Apple loopt twee à drie dagen achter, en 1.7.2 kwam op 1-12 pas om 16:15 live. De eerste volledige dag is dus 2-12.
+
+| | Week 23-29 nov, per dag | 1-12 | 2-12 |
+|---|---|---|---|
+| Vertoningen, alle landen | 597 | 647 | 563 |
+| Downloads (units) | 11,3 | 11 | 8 |
+
+Vertoningen per dag in de genrelanden, gemiddelde week 23-29 nov tegen 2-12: JP 125 → 81, US 71 → 48, BR 32 → 14,
+IT 21 → 32, FR 22 → 21, ES 16 → 12, NL 14 → 16, MX 12 → 15, DE 7 → 21, KR 3 → 2, GB 2 → 2. Turkije geeft geen cijfers.
+Eén dag is te weinig om iets te zeggen; de echte vergelijking is de week van 8-12 tegen die van 23-11.
+
+A/B-test van de productpagina: alleen "Bold iPhone cards (Oct 2026)", 30-10 tot 2-11 op 50% van het verkeer,
+gestopt. Er loopt nu geen test.

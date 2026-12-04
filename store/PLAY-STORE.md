@@ -68,6 +68,19 @@ Open:
 - Bankrekening en belastinggegevens in het Payments-centrum (Jaimy).
 - Productie aanvragen kan pas na 14 dagen met 12 testers; daarna beoordeelt Google nog.
 
+## Stand 4 december
+
+Gezien in Play Console. De gesloten test "Alpha" is goedgekeurd en gepubliceerd met release 5 (1.4.1, van 29-10).
+Er zijn **0 testers** aangemeld, dus de 14 dagen zijn nog niet begonnen. De testlink uit `PLAY-TESTERS.md` werkt nu.
+Productie staat op inactief. Bovenaan staat een melding "Geef je handelaarsstatus aan" (EU-regels voor verkopers):
+alleen Jaimy kan die invullen.
+
+Lokaal ligt een bundel van 1.6.0 (versionCode 8, gebouwd 3-11). Die is niet geüpload. iOS staat op 1.7.2.
+Wie nu tester wordt, krijgt dus een versie van vijf weken oud.
+
+De titel op Play is nog "Crimson Ledger: Murder Sudoku". In de App Store staat sinds 1.6.1 "Mystery Sudoku: Crimson Ledger",
+zonder moordwoord. Play heeft geen trefwoordveld. Of het moordwoord in de Play-titel mag blijven, beslist Jaimy voor de productielancering.
+
 Afbeeldingen opnieuw maken: `node store/make-store-cards.js play <talen>` (1080×1920, Android-toestel)
 en `node store/make-play-graphics.js <talen>` (banner 1024×500 en icoon 512).
 
